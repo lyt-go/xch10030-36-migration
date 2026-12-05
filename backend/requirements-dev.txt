@@ -1,0 +1,4 @@
+# 开发与测试依赖（运行时只需要 requirements.txt）
+-r requirements.txt
+pytest>=8.0
+httpx>=0.27
